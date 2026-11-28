@@ -1,109 +1,75 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/logo-dark.svg">
-    <img src=".github/logo.svg" alt="Tungo" width="220">
-  </picture>
-</p>
+<div align="center">
 
-<p align="center"><a href="README.md">Русский</a> · <b>Қазақша</b> · <a href="README.en.md">English</a></p>
+<br />
 
-# Tungo — жүктеп алуға арналған файлдар
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/logo-dark.svg" />
+  <img alt="Tungo" src=".github/logo.svg" width="240" />
+</picture>
 
-[Tungo](https://tungo.kz/kk) — Қазақстанға арналған 1С:Бухгалтерияның ЖИ-бухгалтері. Мұнда оның бағдарламаларының
-ресми шығарылымдары жинақталған: **1С-ке арналған Tungo кеңейтімі** және Windows пен Mac-қа арналған **Tungo Connector**.
+<br />
+<br />
 
-## Соңғы нұсқаны жүктеп алу
+<a href="README.md">Русский</a> · <b>Қазақша</b> · <a href="README.en.md">English</a>
 
-<!-- Нұсқа нөмірлерін шығарылым скрипттері өздері жаңартады (tungo-1c: tools/release.sh, tungo-connector:
-     scripts/release.sh) — onec-extension және connector белгілерінің арасында; белгілерді өшірмеңіз. -->
+<br />
 
-| Бағдарлама | Нұсқа | Жүктеп алу |
-|---|---|---|
-| 1С-ке арналған Tungo кеңейтімі | <!--onec-extension-->[0.4.14](https://github.com/TungoAI/tungo-releases/releases/tag/onec-extension-v0.4.14)<!--/onec-extension--> | [**Tungo.cfe жүктеу**](https://api.tungo.kz/v1/public/downloads/onec-extension) |
-| Windows-қа арналған Tungo Connector | <!--connector-->[1.1.5](https://github.com/TungoAI/tungo-releases/releases/tag/connector-v1.1.5)<!--/connector--> | [**Windows үшін жүктеу**](https://api.tungo.kz/v1/public/downloads/connector?os=windows&arch=amd64) |
-| Mac-қа арналған Tungo Connector (Apple M және Intel) | <!--connector-->[1.1.5](https://github.com/TungoAI/tungo-releases/releases/tag/connector-v1.1.5)<!--/connector--> | [**Mac үшін жүктеу**](https://api.tungo.kz/v1/public/downloads/connector?os=darwin&arch=arm64) |
+**1С-ке арналған кеңейту және Tungo Connector — ресми жүктеу файлдары**
 
-Батырмалар әрқашан осы репозиторийдегі соңғы шығарылымның файлына апарады. Сайттағы дәл осындай бет —
-[tungo.kz/kk/download](https://tungo.kz/kk/download). Барлық нұсқалар:
-[кеңейтім](https://github.com/TungoAI/tungo-releases/releases?q=onec-extension-v&expanded=true) ·
-[Tungo Connector](https://github.com/TungoAI/tungo-releases/releases?q=connector-v&expanded=true).
+<br />
+
+| Бағдарлама | Нұсқа | Жүктеу |
+| :--- | :---: | :---: |
+| **1С-ке арналған Tungo кеңейтуі** | <!--onec-extension-->[0.4.14](https://github.com/TungoAI/tungo-releases/releases/tag/onec-extension-v0.4.14)<!--/onec-extension--> | [**.cfe жүктеу**](https://api.tungo.kz/v1/public/downloads/onec-extension) |
+| **Tungo Connector · Windows** | <!--connector-->[1.1.5](https://github.com/TungoAI/tungo-releases/releases/tag/connector-v1.1.5)<!--/connector--> | [**.exe жүктеу**](https://api.tungo.kz/v1/public/downloads/connector?os=windows&arch=amd64) |
+| **Tungo Connector · Mac** | <!--connector-->[1.1.5](https://github.com/TungoAI/tungo-releases/releases/tag/connector-v1.1.5)<!--/connector--> | [**.pkg жүктеу**](https://api.tungo.kz/v1/public/downloads/connector?os=darwin&arch=arm64) |
+
+<sub>Сілтемелер әрқашан соңғы шығарылымға апарады · [барлық нұсқалар](https://github.com/TungoAI/tungo-releases/releases) · [tungo.kz/download](https://tungo.kz/download)</sub>
+
+</div>
+
+---
 
 ## Бұл не
 
-- **1С-ке арналған Tungo кеңейтімі** (`Tungo.cfe`) — Tungo тікелей 1С терезесінде: ЖИ-бухгалтермен чат, құжаттардағы
-  «Проверить в Tungo» және «Спросить Tungo» батырмалары, Tungo ұсыныстарын мақұлдау — бәрі 1С-тен шықпай.
-- **Tungo Connector** — кеңседегі компьютерге арналған бағдарлама. 1С базасы бұлтта емес, өзіңізде тұрса керек:
-  бағдарлама оны ақ IP-мекенжайсыз және желіні баптаусыз Tungo-мен байланыстырады. Өзі жаңарады.
+- **1С-ке арналған Tungo кеңейтуі** — Tungo тікелей «1С:Бухгалтерия Қазақстан үшін» терезесінде: ЖИ-бухгалтермен чат және оның ұсыныстарын 1С-тен шықпай мақұлдау.
+- **Tungo Connector** — 1С базасы бұлтта емес, сізде орнатылған болса, кеңседегі компьютерге арналған бағдарлама. 1С-ті Tungo-мен ақ IP-сіз және желіні баптаусыз байланыстырады, өздігінен жаңарады.
 
-1С-іңіз 1С:Фреш-те немесе провайдердің бұлтында тұрса, кеңседегі бағдарламаның қажеті жоқ —
-[«1С қосу: қай тәсілді таңдау керек»](https://docs.tungo.kz/kk/1c/overview) бетін қараңыз.
+1С 1С:Фреш-те немесе провайдердің бұлтында болса — Connector қажет емес: [қай тәсілді таңдау керек](https://docs.tungo.kz/1c/overview).
 
-## Жүйелік талаптар
+## Орнату
 
-**Кеңейтім**
-- «Қазақстанға арналған 1С:Бухгалтерия», 3.0 редакциясы ([қандай 1С жарайды](https://docs.tungo.kz/kk/1c/supported)).
-- 1С:Предприятие платформасы, 8.3.14 немесе одан жаңа нұсқасы.
-- Кеңейтімді 1С әкімшісі орнатады.
+<details>
+<summary><b>Кеңейтуді қалай орнатуға болады</b></summary>
 
-**Tungo Connector**
-- Windows 10/11 немесе Windows Server 2016 және одан жаңасы (64 бит); не болмаса macOS 12 және одан жаңасы
-  (Apple M және Intel).
-- 1С базасына қолжетімді және интернетке шыға алатын кеңседегі компьютер.
+<br />
 
-## Кеңейтімді орнату
+1. 1С-те: «Әкімшілендіру» → «Баспа нысандары, есептер және өңдеулер» → «Кеңейтулер».
+2. «Файлдан қосу» батырмасын басып, `Tungo.cfe` таңдаңыз (Tungo орнатылған болса — «Файлдан жаңарту»).
+3. Кеңейтудің «Қауіпсіз режим» белгісін алып тастаңыз.
+4. Пайдаланушыларға «Tungo пайдалану» рөлін беріп, 1С-ті қайта іске қосыңыз.
 
-1. [`Tungo.cfe`](https://api.tungo.kz/v1/public/downloads/onec-extension) файлын жүктеп алыңыз.
-2. 1С-те «Администрирование» → «Печатные формы, отчёты и обработки» → «Расширения» бөлімін ашыңыз.
-3. «Добавить из файла» батырмасын басып, файлды таңдаңыз. Tungo бұрыннан орнатылған болса — оны таңдап,
-   «Обновить из файла» батырмасын басыңыз.
-4. Tungo кеңейтімінде «Безопасный режим» белгісін алып тастаңыз — әйтпесе 1С оған Tungo-мен байланысуға рұқсат бермейді.
-5. Пайдаланушыларға «Использование Tungo» рөлін беріп, 1С-ті қайта іске қосыңыз.
+«1С:Бухгалтерия Қазақстан үшін» 3.0 және 8.3.14 немесе жаңарақ платформа қажет. 1С бұлтында кеңейтуді провайдердің қолдау қызметі орнатады.
 
-1С бұлтта тұрса, кеңейтімді провайдердің қолдау қызметі орнатады — оларға файлды немесе сілтемені жіберіңіз.
+</details>
 
-## Tungo Connector орнату
+<details>
+<summary><b>Tungo Connector-ды қалай орнатуға болады</b></summary>
 
-1. Орнатқышты жүктеп алыңыз: [Windows](https://api.tungo.kz/v1/public/downloads/connector?os=windows&arch=amd64) ·
-   [Mac](https://api.tungo.kz/v1/public/downloads/connector?os=darwin&arch=arm64).
-2. **Windows:** `.exe` файлын іске қосып, рұқсат туралы сұраққа «Иә» деп жауап беріңіз. **Mac:** `.pkg` файлын ашып,
-   орнатқыштың қадамдарын орындаңыз. Содан кейін бағдарлама терезесі ашылады.
-3. 1С базасын белгілеп, 1С-ке қай пайдаланушы атымен кіретініңізді тексеріңіз.
-4. «Подключить к Tungo» батырмасын басыңыз — браузерде Tungo ашылады. Компанияны таңдап, бағдарлама терезесінде
-   көрсетілген санды басыңыз.
+<br />
 
-**Жүйе ескерту берсе.** Бағдарламада әзірге код қолтаңбасы сертификаты жоқ, сондықтан Windows пен macOS растауды
-сұрайды. Windows: «Windows жүйесі компьютеріңізді қорғады» терезесінде «Толығырақ» → «Бәрібір іске қосу» батырмасын
-басыңыз. Mac: «Жүйе параметрлері» → «Құпиялылық және қауіпсіздік» бөлімін ашып, «Бәрібір ашу» батырмасын басыңыз.
+1. Орнатқышты іске қосыңыз: Windows — `.exe`, Mac — `.pkg`.
+2. Бағдарлама терезесінде 1С базасын белгілеңіз.
+3. «Tungo-ға қосу» батырмасын басып, браузерде компанияны таңдап, бағдарлама терезесіндегі санды растаңыз.
+
+Windows 10/11 немесе Server 2016+ (64 бит), macOS 12+. Жүйе белгісіз баспагер туралы ескертсе: Windows — «Толығырақ» → «Бәрібір орындау»; Mac — «Жүйе баптаулары» → «Құпиялылық және қауіпсіздік» → «Бәрібір ашу».
+
+</details>
 
 ## Жаңарту
 
-- **Tungo Connector өзі жаңарады**: іске қосылғаннан кейін бір минуттан соң, одан әрі әр 6 сағат сайын жаңартуды
-  тексереді және тек Tungo қолтаңбасы бар шығарылымды орнатады. Қолмен ештеңе жүктеп алудың қажеті жоқ.
-- **Кеңейтімді** 1С әкімшісі жаңартады: «Расширения» → Tungo → «Обновить из файла» → жаңа `Tungo-<нұсқа>.cfe`,
-  содан кейін 1С-ті қайта іске қосу керек. Не өзгергені — шығарылымның жазбаларында.
-
-## Шығарылымда не бар
-
-Тегтер: `onec-extension-v<нұсқа>` — кеңейтім, `connector-v<нұсқа>` — Tungo Connector.
-
-| Файл | Не үшін |
-|---|---|
-| `Tungo-<нұсқа>.cfe` | 1С-ке арналған кеңейтім |
-| `TungoConnector-<нұсқа>.exe` | Windows-қа арналған орнатқыш |
-| `TungoConnector-<нұсқа>.pkg` | Mac-қа арналған орнатқыш (Apple M және Intel) |
-| `TungoConnector-<нұсқа>-mac.zip` | Mac-қа арналған сол қолданба, zip түрінде — қосалқы нұсқа |
-| `tungo-connector-<нұсқа>-darwin-*` | Mac-та өздігінен жаңару үшін, жүктеп алудың қажеті жоқ |
-| `manifest.json` | шығарылымның Tungo-ға арналған қызметтік сипаттамасы |
-
-`v1.0.0` және `v1.1.4` тегтері бар шығарылымдар — мұрағаттық, таратудың алғашқы схемасынан қалған.
+Tungo Connector өздігінен жаңарады. Кеңейтуді 1С әкімшісі жаңартады: «Кеңейтулер» → Tungo → «Файлдан жаңарту».
 
 ## Қолдау
 
-Сұрақтар мен мәселелер — Tungo жеке кабинеті арқылы ([app.tungo.kz](https://app.tungo.kz)): «Анықтама орталығы» →
-«Бізге жазу». Бұл репозиторийде мәселелер туралы хабарламалар қабылданбайды.
-
-## Шарттар
-
-Бағдарламалар Tungo сервисімен жұмыс істеу үшін [пайдалану шарттары (жария оферта)](https://tungo.kz/kk/legal/terms)
-бойынша беріледі; барлық құжаттар — [tungo.kz/kk/legal](https://tungo.kz/kk/legal) бетінде. Бұл репозиторийде
-бастапқы код жарияланбайды.
+Tungo жеке кабинеті арқылы — [app.tungo.kz](https://app.tungo.kz) → «Көмек орталығы». Шарттар — [tungo.kz/legal](https://tungo.kz/legal).

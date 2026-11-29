@@ -21,8 +21,8 @@
 | Бағдарлама | Нұсқа | Жүктеу |
 | :--- | :---: | :---: |
 | **1С-ке арналған Tungo кеңейтуі** | <!--onec-extension-->[0.4.15](https://github.com/TungoAI/tungo-releases/releases/tag/onec-extension-v0.4.15)<!--/onec-extension--> | [**.cfe жүктеу**](https://api.tungo.kz/v1/public/downloads/onec-extension) |
-| **Tungo Connector · Windows** | <!--connector-->[1.1.7](https://github.com/TungoAI/tungo-releases/releases/tag/connector-v1.1.7)<!--/connector--> | [**.exe жүктеу**](https://api.tungo.kz/v1/public/downloads/connector?os=windows&arch=amd64) |
-| **Tungo Connector · Mac** | <!--connector-->[1.1.7](https://github.com/TungoAI/tungo-releases/releases/tag/connector-v1.1.7)<!--/connector--> | [**.pkg жүктеу**](https://api.tungo.kz/v1/public/downloads/connector?os=darwin&arch=arm64) |
+| **Tungo Connector · Windows** | <!--connector-->[1.1.8](https://github.com/TungoAI/tungo-releases/releases/tag/connector-v1.1.8)<!--/connector--> | [**.exe жүктеу**](https://api.tungo.kz/v1/public/downloads/connector?os=windows&arch=amd64) |
+| **Tungo Connector · Mac** | <!--connector-->[1.1.8](https://github.com/TungoAI/tungo-releases/releases/tag/connector-v1.1.8)<!--/connector--> | [**.pkg жүктеу**](https://api.tungo.kz/v1/public/downloads/connector?os=darwin&arch=arm64) |
 
 <sub>Сілтемелер әрқашан соңғы шығарылымға апарады · [барлық нұсқалар](https://github.com/TungoAI/tungo-releases/releases) · [tungo.kz/download](https://tungo.kz/download)</sub>
 

@@ -20,7 +20,7 @@
 
 | Программа | Версия | Скачать |
 | :--- | :---: | :---: |
-| **Расширение Tungo для 1С** | <!--onec-extension-->[1.0.4](https://github.com/TungoAI/tungo-releases/releases/tag/onec-extension-v1.0.4)<!--/onec-extension--> | [**Скачать .cfe**](https://api.tungo.kz/v1/public/downloads/onec-extension) |
+| **Расширение Tungo для 1С** | <!--onec-extension-->[1.0.5](https://github.com/TungoAI/tungo-releases/releases/tag/onec-extension-v1.0.5)<!--/onec-extension--> | [**Скачать .cfe**](https://api.tungo.kz/v1/public/downloads/onec-extension) |
 | **Tungo Connector · Windows** | <!--connector-->[1.1.17](https://github.com/TungoAI/tungo-releases/releases/tag/connector-v1.1.17)<!--/connector--> | [**Скачать .exe**](https://api.tungo.kz/v1/public/downloads/connector?os=windows&arch=amd64) |
 | **Tungo Connector · Mac** | <!--connector-->[1.1.17](https://github.com/TungoAI/tungo-releases/releases/tag/connector-v1.1.17)<!--/connector--> | [**Скачать .pkg**](https://api.tungo.kz/v1/public/downloads/connector?os=darwin&arch=arm64) |
 
